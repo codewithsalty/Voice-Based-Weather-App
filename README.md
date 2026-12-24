@@ -2,9 +2,9 @@
 
 Type a city and the app reads the current weather out loud: temperature, wind, pressure, humidity, visibility and UV index. Type `q` to quit.
 
-<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
+<br/>
 
-## Run it
+<h3><img src="assets/readme/s-run.svg" width="100%" alt="Run it"/></h3>
 
 1. Get a free API key from [weatherapi.com](https://www.weatherapi.com/).
 2. Paste it into `api_key` in the script for your system.
@@ -23,7 +23,9 @@ pip install requests pyttsx3
 
 `pyttsx3` is only needed on Windows.
 
-## What you hear
+<br/>
+
+<h3><img src="assets/readme/s-hear.svg" width="100%" alt="What you hear"/></h3>
 
 ```text
 The current weather of New York is 22 degrees Celsius or 72 degrees Fahrenheit.
@@ -33,6 +35,10 @@ Humidity is 60 percent.
 ```
 
 Free to use. Just give me the credit (:
+
+<br/>
+
+<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
 
 <p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python, WeatherAPI, macOS say, pyttsx3"/></p>
 
