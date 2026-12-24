@@ -27,9 +27,7 @@ while True:
         speak("Goodbye! Stay safe and have a nice day my friend !")
         break
 
-"""
-UPDATE YOUR API KEY BELOW ONLY IF U DONT HAVE ANY TRY GETTING YOURS FROM weatherapi.com
-"""
+    # UPDATE YOUR API KEY BELOW. IF YOU DON'T HAVE ONE, GET YOURS FROM weatherapi.com
     try:
         api_key = "ENTER YOUR API KEY HERE OR GET YOURS FROM WEATHERAPI.COM "
         url = f"https://api.weatherapi.com/v1/current.json?key={api_key}&q={city}&aqi=no"
